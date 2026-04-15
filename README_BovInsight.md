@@ -139,3 +139,43 @@ Este proyecto permite trabajar temas como:
 - manejo de archivos CSV;
 - uso de estructuras condicionales y ciclos;
 - generación de evidencias para repositorio.
+
+## Analisis del trabajo realizado 
+
+En este proyecto desarrollé un programa en Python que permite analizar datos ganaderos a partir 
+de un archivo CSV. El sistema carga la información, valida que los datos sean correctos, realiza
+conversiones necesarias y ejecuta un análisis automático para generar reportes.
+
+Además, el programa organiza los resultados en diferentes archivos, facilitando su lectura e
+interpretación.
+
+### ¿Qué se observó?
+
+Durante la ejecución del programa se pudo observar que:
+
+- Los datos fueron cargados correctamente sin errores.
+- Se procesaron más de 50,000 registros de información ganadera.
+- El sistema identificó correctamente valores faltantes y datos inconsistentes.
+- Se generaron estadísticas claras sobre peso, producción de leche y costos.
+- Se detectaron alertas importantes como animales con bajo peso o en observación.
+
+Esto demuestra que el programa funciona de manera eficiente y logra procesar grandes volúmenes
+de información.
+
+### ¿Qué resultados se esperaban?
+
+Se esperaba que el sistema fuera capaz de:
+
+- Leer correctamente el archivo CSV
+- Validar la estructura de los datos
+- Generar estadísticas confiables
+- Detectar posibles problemas en los datos (alertas)
+- Crear archivos de salida organizados automáticamente
+
+Finalmente, los resultados obtenidos cumplieron con lo esperado, ya que el programa generó
+correctamente los archivos de resumen y el reporte final en la carpeta "salidas", permitiendo
+analizar la información de forma clara y ordenada.
+
+# Autor 
+
+Alejandra Valencia Villa
